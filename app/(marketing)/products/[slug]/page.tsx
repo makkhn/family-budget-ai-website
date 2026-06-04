@@ -388,7 +388,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                     one-off purchase approach explained in the founder story.
                   </p>
                 </div>
-                <div className="mt-8 grid gap-4 md:grid-cols-3">
+                <div className="mt-8 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
                   {familyBudgetStoreBadges.map((badge) => {
                     const store = project.storeListings?.find(
                       (listing) => listing.label === badge.label,
@@ -403,19 +403,19 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                       key={store.label}
                       href={store.href}
                       aria-label={store.label}
-                      className="flex min-h-44 flex-col justify-between rounded-[1.4rem] border border-pink-200/70 bg-[#fff7fb] px-5 py-6 transition hover:-translate-y-0.5 hover:bg-white"
+                      className="flex min-h-44 flex-col items-center justify-center rounded-[1.4rem] border border-pink-200/70 bg-[#fff7fb] px-5 py-6 text-center transition hover:-translate-y-0.5 hover:bg-white"
                     >
-                      <div className="flex h-16 items-center">
+                      <div className="flex h-20 w-full items-center justify-center">
                         <Image
                           src={badge.src}
                           alt={store.label}
                           width={badge.width}
                           height={badge.height}
-                          className="max-h-14 w-auto"
+                          className="max-h-16 w-auto max-w-full object-contain"
                           unoptimized
                         />
                       </div>
-                      <h3 className="mt-4 font-display text-2xl font-semibold text-[#34263d]">
+                      <h3 className="mt-5 font-display text-xl font-semibold leading-tight text-[#34263d]">
                         {store.title}
                       </h3>
                     </a>
