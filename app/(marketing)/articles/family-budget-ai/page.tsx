@@ -112,9 +112,9 @@ const storeBadges = [
   {
     label: "Get it on Google Play",
     href: storeListings[1].href,
-    src: "/images/family-budget-ai/store-badges/google-play.svg",
+    src: "/images/family-budget-ai/store-badges/google-play.png",
     width: 646,
-    height: 192,
+    height: 250,
   },
   {
     label: "Available at Amazon Appstore",
