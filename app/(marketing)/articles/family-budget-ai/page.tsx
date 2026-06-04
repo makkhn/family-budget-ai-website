@@ -394,7 +394,7 @@ export default function FamilyBudgetAiArticlePage() {
                 in the world, you can easily adapt it to suit your needs.
               </p>
               <p>I hope it brings your family the same clarity it brought mine.</p>
-              <div className="pt-2">
+              <div id="stores" className="scroll-mt-28 pt-2">
                 <StoreBadges />
               </div>
             </div>
@@ -422,10 +422,7 @@ export default function FamilyBudgetAiArticlePage() {
             </div>
           </section>
 
-          <section
-            id="stores"
-            className="border-t border-pink-100 bg-[#fff7fb] px-6 py-10 sm:px-10 sm:py-12"
-          >
+          <section className="border-t border-pink-100 bg-[#fff7fb] px-6 py-10 sm:px-10 sm:py-12">
             <div className="mx-auto max-w-5xl">
               <div className="max-w-3xl space-y-4">
                 <p className="text-[0.72rem] font-semibold uppercase tracking-[0.38em] text-[#b46f93]">
