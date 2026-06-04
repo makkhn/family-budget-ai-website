@@ -313,10 +313,10 @@ export default function FamilyBudgetAiArticlePage() {
                 you aren&apos;t looking.
               </p>
               <p>
-                That was the light bulb moment. My husband and I were already
-                dabbling in the tech and AI sector, and that&apos;s when I
-                thought: why don&apos;t I create my own budget tracking app?
-                That was the birth of Family Budget AI, designed specifically to
+                That was the light-bulb moment. I stopped looking for the
+                perfect budget tracker and decided to build one around how our
+                family actually manages money. That was the birth of Family
+                Budget AI, designed specifically to
                 suit our family&apos;s needs and track our spending.
               </p>
               <p>
