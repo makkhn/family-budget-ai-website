@@ -73,6 +73,12 @@ const familyBudgetStoreBadges = [
     height: 40,
   },
   {
+    label: "Google Play",
+    src: "/images/family-budget-ai/store-badges/google-play.svg",
+    width: 646,
+    height: 192,
+  },
+  {
     label: "Amazon Appstore",
     src: "/images/family-budget-ai/store-badges/amazon-appstore.svg",
     width: 697,

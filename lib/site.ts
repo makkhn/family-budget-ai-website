@@ -185,6 +185,11 @@ export const projectPages: ProjectPage[] = [
         href: "https://apps.apple.com/gb/app/family-budget-ai-tracker/id6763935731",
       },
       {
+        label: "Google Play",
+        title: "Family Budget AI",
+        href: "https://play.google.com/store/apps/details?id=uk.co.mydevstudio.familybudgetai",
+      },
+      {
         label: "Amazon Appstore",
         title: "Family Budget AI",
         href: "https://www.amazon.com/gp/mas/dl/android?p=uk.co.mydevstudio.familybudgetai.amazon",

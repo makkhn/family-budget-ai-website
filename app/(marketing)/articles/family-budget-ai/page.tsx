@@ -82,6 +82,12 @@ const storeListings = [
     cta: "Download on the App Store",
   },
   {
+    label: "Google Play",
+    title: "Family Budget AI",
+    href: "https://play.google.com/store/apps/details?id=uk.co.mydevstudio.familybudgetai",
+    cta: "Get it on Google Play",
+  },
+  {
     label: "Amazon Appstore",
     title: "Family Budget AI",
     href: "https://www.amazon.com/gp/mas/dl/android?p=uk.co.mydevstudio.familybudgetai.amazon",
@@ -104,15 +110,22 @@ const storeBadges = [
     height: 40,
   },
   {
-    label: "Available at Amazon Appstore",
+    label: "Get it on Google Play",
     href: storeListings[1].href,
+    src: "/images/family-budget-ai/store-badges/google-play.svg",
+    width: 646,
+    height: 192,
+  },
+  {
+    label: "Available at Amazon Appstore",
+    href: storeListings[2].href,
     src: "/images/family-budget-ai/store-badges/amazon-appstore.svg",
     width: 697,
     height: 210,
   },
   {
     label: "Huawei AppGallery",
-    href: storeListings[2].href,
+    href: storeListings[3].href,
     src: "/images/family-budget-ai/store-badges/huawei-appgallery.svg",
     width: 564,
     height: 168,
