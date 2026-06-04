@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 342 102" role="img" aria-labelledby="title desc">
+  <title id="title">Available at Amazon Appstore</title>
+  <desc id="desc">Black Amazon Appstore badge with white text and orange smile.</desc>
+  <rect width="342" height="102" rx="12" fill="#000"/>
+  <rect x="1.5" y="1.5" width="339" height="99" rx="10.5" fill="none" stroke="#2d2d2d" stroke-width="3"/>
+  <text x="171" y="26" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle">available at</text>
+  <text x="171" y="62" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" text-anchor="middle">amazon appstore</text>
+  <path d="M92 74c25 13 60 17 91 4 4-2 7 4 3 7-28 20-72 18-98-4-3-3 0-9 4-7Z" fill="#ff9900"/>
+  <path d="M189 76c-4-5-21-2-28-1-3 0-4-3-1-5 13-9 36-7 39-4 3 4-1 26-14 36-3 2-6 1-4-3 3-7 12-19 8-23Z" fill="#ff9900"/>
+</svg>
