@@ -233,20 +233,20 @@ function ArticleImageGroup({
 
 function StoreBadges() {
   return (
-    <div className="flex flex-wrap items-center gap-3 sm:gap-4">
+    <div className="grid max-w-xl grid-cols-2 gap-3 sm:gap-4">
       {storeBadges.map((badge) => (
         <a
           key={badge.label}
           href={badge.href}
           aria-label={badge.label}
-          className="inline-flex h-12 overflow-hidden rounded-[0.55rem] shadow-[0_12px_28px_rgba(52,38,61,0.18)] transition hover:-translate-y-0.5 sm:h-14"
+          className="flex h-14 items-center justify-center overflow-hidden rounded-[0.65rem] shadow-[0_12px_28px_rgba(52,38,61,0.18)] transition hover:-translate-y-0.5 sm:h-16"
         >
           <Image
             src={badge.src}
             alt={badge.label}
             width={badge.width}
             height={badge.height}
-            className="h-full w-auto"
+            className="max-h-full w-auto max-w-full object-contain"
             unoptimized
           />
         </a>
