@@ -375,7 +375,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
             ) : null}
 
             {project.storeListings ? (
-              <section className="rounded-[2rem] border border-pink-200/50 bg-white p-8 shadow-glow sm:p-10">
+              <section id="stores" className="scroll-mt-28 rounded-[2rem] border border-pink-200/50 bg-white p-8 shadow-glow sm:p-10">
                 <div className="max-w-3xl space-y-4">
                   <p className="text-[0.72rem] font-semibold uppercase tracking-[0.38em] text-[#b46f93]">
                     App Stores

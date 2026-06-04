@@ -10,18 +10,18 @@ export const siteDescription =
 export const navigation = [
   { label: "App", href: "/products/family-budget-ai" },
   { label: "Story", href: "/articles/family-budget-ai" },
-  { label: "Stores", href: "/articles/family-budget-ai#stores" },
+  { label: "Stores", href: "/products/family-budget-ai#stores" },
 ] as const;
 
 export const primaryCtaLabel = "Find the app";
-export const primaryCtaHref = "/articles/family-budget-ai#stores";
+export const primaryCtaHref = "/products/family-budget-ai#stores";
 
 export const heroContent = {
   eyebrow: "Family Budget AI",
   titleLine1: "No-subscription",
   titleLine2: "family budgeting.",
   sub: "Track household spending, bills, savings pots, receipts, currencies, and partner sync in one calmer app.",
-  primaryCta: { label: "Find the app", href: "/articles/family-budget-ai#stores" },
+  primaryCta: { label: "Find the app", href: "/products/family-budget-ai#stores" },
   secondaryCta: { label: "Read the story", href: "/articles/family-budget-ai" },
 } as const;
 
@@ -153,7 +153,7 @@ export const projectPages: ProjectPage[] = [
     },
     secondaryCta: {
       label: "Find the app",
-      href: "/articles/family-budget-ai#stores",
+      href: "/products/family-budget-ai#stores",
     },
     tags: ["Family budget", "Bills", "Savings pots", "Partner sync", "AI assistant"],
     outcomes: [
@@ -294,7 +294,7 @@ export const finalCtaContent = {
   eyebrow: "Get the app",
   title: "Ready to budget together?",
   copy: "Read the founder story or open the app listing for your device.",
-  primaryCta: { label: "Find the app", href: "/articles/family-budget-ai#stores" },
+  primaryCta: { label: "Find the app", href: "/products/family-budget-ai#stores" },
   secondaryCta: { label: "Read the story", href: "/articles/family-budget-ai" },
 } as const;
 
@@ -303,7 +303,7 @@ export const footerCommercialLine = "Built for shared household money, receipts,
 
 export const footerContactLinks = [
   { label: "Read the story", href: "/articles/family-budget-ai" },
-  { label: "Find the app", href: "/articles/family-budget-ai#stores" },
+  { label: "Find the app", href: "/products/family-budget-ai#stores" },
 ] as const;
 
 export const footerColumns = [
@@ -312,7 +312,7 @@ export const footerColumns = [
     links: [
       { label: "Family Budget AI", href: "/products/family-budget-ai" },
       { label: "Founder story", href: "/articles/family-budget-ai" },
-      { label: "App stores", href: "/articles/family-budget-ai#stores" },
+      { label: "App stores", href: "/products/family-budget-ai#stores" },
     ],
   },
   {
