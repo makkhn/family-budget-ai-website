@@ -239,14 +239,14 @@ function StoreBadges() {
           key={badge.label}
           href={badge.href}
           aria-label={badge.label}
-          className="flex h-14 items-center justify-center overflow-hidden rounded-[0.65rem] shadow-[0_12px_28px_rgba(52,38,61,0.18)] transition hover:-translate-y-0.5 sm:h-16"
+          className="flex h-16 items-center justify-center rounded-[0.85rem] bg-white px-4 shadow-[0_12px_28px_rgba(52,38,61,0.14)] transition hover:-translate-y-0.5 sm:h-[4.5rem]"
         >
           <Image
             src={badge.src}
             alt={badge.label}
             width={badge.width}
             height={badge.height}
-            className="max-h-full w-auto max-w-full object-contain"
+            className="h-11 w-[10rem] object-contain sm:h-12 sm:w-[11rem]"
             unoptimized
           />
         </a>
